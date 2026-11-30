@@ -1,3 +1,11 @@
+kubeos-base (0.2.0-15) trixie; urgency=medium
+
+  * Relicensed to AGPL-3.0: this package's own code is now under the GNU Affero
+    General Public License version 3, full text in debian/copyright. Third-party
+    content it redistributes keeps its own licence (see the Files stanzas).
+
+ -- KubeOS <mail@kubeos.in>  Mon, 30 Nov 2026 19:31:40 +0530
+
 kubeos-base (0.2.0-14) trixie; urgency=medium
 
   * Depend on kubeos-firewall, so every KubeOS node gets the INPUT default-deny firewall with
