@@ -1,3 +1,25 @@
+kubeos-base (0.2.0-17) trixie; urgency=medium
+
+  * Ship /etc/systemd/system/rpcbind.socket.d/10-kubeos.conf: rpcbind listens on
+    127.0.0.1/[::1]:111 instead of every interface. KubeOS is an NFS client, so
+    nothing outside the node needs port 111.
+ -- KubeOS <mail@kubeos.in>  Mon, 01 Dec 2026 15:05:00 +0530
+
+kubeos-base (0.2.0-16) trixie; urgency=medium
+
+  * Ship /etc/systemd/journald.conf.d/99-kubeos.conf: Storage=persistent with a
+    1 GiB cap, so a crash or a failed first boot leaves a journal to read.
+
+ -- KubeOS <mail@kubeos.in>  Mon, 01 Dec 2026 13:06:00 +0530
+
+kubeos-base (0.2.0-15) trixie; urgency=medium
+
+  * Relicensed to AGPL-3.0: this package's own code is now under the GNU Affero
+    General Public License version 3, full text in debian/copyright. Third-party
+    content it redistributes keeps its own licence (see the Files stanzas).
+
+ -- KubeOS <mail@kubeos.in>  Mon, 30 Nov 2026 19:31:40 +0530
+
 kubeos-base (0.2.0-14) trixie; urgency=medium
 
   * Depend on kubeos-firewall, so every KubeOS node gets the INPUT default-deny firewall with
